@@ -1,0 +1,6 @@
+START
+    Input length
+    Input width
+    Set area to length x width
+    PRINT The area 
+END

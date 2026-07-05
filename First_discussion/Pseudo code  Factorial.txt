@@ -1,0 +1,17 @@
+START
+    Input n
+    IF n < 0 THEN
+        PRINT "Invalid input"
+    ENDIF
+    IF n == 0 OR n == 1 THEN
+        Set result to 1
+    ELSE
+        Set result to 1
+        Set i to 1
+        WHILE i <= n DO
+            Set result to result * i
+            Set i to i + 1
+        END WHILE
+    ENDIF
+    PRINT "The factorial of" + n + "is:" + result
+END

@@ -1,0 +1,14 @@
+START
+    Input n
+    IF n < 1 THEN
+        PRINT "Invalid input"
+    ELSE
+        Set result to 0
+        Set i to 1
+        WHILE i <= n DO
+            Set result to result + i
+            Set i to i + 1
+        END WHILE
+    ENDIF
+    PRINT "The sum from 1 to" + n + "is:" + result
+END

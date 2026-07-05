@@ -1,0 +1,8 @@
+START
+    Input number1
+    Input number2
+    Input number3
+    Set sum to number1 + number2 + number3
+    Set average to sum / 3
+    PRINT The average
+END
