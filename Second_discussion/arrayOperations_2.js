@@ -21,6 +21,7 @@ for (let i = numbers.length - 1; i >= 0; i--) {
   console.log(numbers[i]);
 }
 console.log("\n");
+
 // 3. Searching in an Array
 let Snumbers = [5, 10, 15, 20, 25];
 if (Snumbers.includes(25)) {
@@ -37,7 +38,7 @@ console.log(scores);
 scores.sort((a, b) => b - a);
 console.log(scores);
 names.sort();
-console.log(names);
+console.log(names); 
 names.sort((a, b) => b.localeCompare(a));
 console.log(names);
 console.log("\n");

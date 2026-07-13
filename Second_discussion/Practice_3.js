@@ -5,7 +5,7 @@ function welcome() {
 }
 welcome();
 
-// With Arguments: Write a function called square that takes a number as input and prints its
+// With Arguments: Write a function called square that takes a number as input and prints its square
 function square(number) {
   console.log("the square of the " + number + " is " + number * number);
 }

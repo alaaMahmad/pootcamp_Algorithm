@@ -25,7 +25,7 @@ function highPass(arr, cutoff) {
   });
   return filteredArr.sort((a, b) => a - b);
 }
-var result = highPass([6, 8, 3, 10, 2, 5, 9], 5);
+var result = highPass([6, 8, 3, 10, 2, 5, -9], 5);
 console.log(result);
 console.log("\n");
 
@@ -38,7 +38,6 @@ function betterThanAverage(arr) {
   }
   var average = sum / arr.length;
   var count = 0;
-  // count how many values are greated than the average
   for (var i = 0; i < arr.length; i++) {
     if (arr[i] > average) {
       count++;
